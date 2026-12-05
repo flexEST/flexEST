@@ -6,4 +6,4 @@ I build Tələbə+ and open-source tools for developers.
 
 ![Language distribution across my public GitHub repositories](./languages.svg)
 
-Measured by the bytes GitHub attributes to each language in my 25 most recently pushed public, non-fork repositories (excluding this profile repo). These percentages aren't a measure of skill or coding time.
+
