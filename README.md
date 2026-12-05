@@ -34,7 +34,7 @@ I’m an IT student in Azerbaijan and the builder of [Tələbə+](https://telebe
 
 ## Tech
 
-**Languages:** Dart, Kotlin, Go, Python, C, TypeScript, JavaScript  
+**Languages:** Dart, Kotlin, Go, Python, C, TypeScript, HTML, JavaScript  
 **Frameworks and data:** Flutter, Android, PostgreSQL, Supabase, Firebase  
 **Tools and platforms:** Linux, Git, GitHub Actions, Vercel
 
