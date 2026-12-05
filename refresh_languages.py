@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import re
 import sys
+from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
@@ -25,17 +26,20 @@ def get(path, token):
 def counts(owner, token):
     picked = []
     for page in range(1, 100):
-        repos = get(f"/users/{quote(owner, safe='')}/repos?type=owner&sort=pushed&direction=desc&per_page=100&page={page}", token)
-        for repo in repos:
-            if repo["fork"] or repo["private"] or not repo["size"] or repo["name"].lower() == owner.lower():
-                continue
-            picked.append(repo["name"])
-            if len(picked) == 25:
-                break
-        if len(picked) == 25 or len(repos) < 100:
+        repos = get(f"/users/{quote(owner, safe='')}/repos?type=owner&per_page=100&page={page}", token)
+        picked.extend(repo["name"] for repo in repos if not repo["private"])
+        if len(repos) < 100:
             break
     def language_counts(name):
-        return get(f"/repos/{quote(owner, safe='')}/{quote(name, safe='')}/languages", token)
+        try:
+            return get(f"/repos/{quote(owner, safe='')}/{quote(name, safe='')}/languages", token)
+        except HTTPError as error:
+            if error.code == 403:
+                details = json.load(error)
+                if details.get("message") == "Repository access blocked" and details.get("block"):
+                    print("Skipping a repository blocked by GitHub.", file=sys.stderr)
+                    return {}
+            raise
     total = Counter()
     with ThreadPoolExecutor(max_workers=4) as pool:
         for result in pool.map(language_counts, picked):
@@ -84,3 +88,4 @@ if __name__ == "__main__":
     if not result:
         raise SystemExit("No language data returned; preserving the existing card")
     Path("languages.svg").write_text(render(result), encoding="utf-8")
+

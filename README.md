@@ -42,7 +42,7 @@ I’m an IT student in Azerbaijan and the builder of [Tələbə+](https://telebe
 
 ![Language distribution by code size across my recent public GitHub repositories](./languages.svg)
 
-Percentages reflect code size across 25 recent public, non-fork repositories, not time spent or proficiency.
+This snapshot reflects code size across 73 public repositories with accessible language data, not time spent or proficiency. Private repositories and one repository whose language data GitHub blocks are not included.
 
 ## Let’s connect
 
