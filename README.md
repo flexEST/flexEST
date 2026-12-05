@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:a371f7&height=200&section=header&text=flexEST&fontSize=60&fontColor=ffffff&desc=Android%20apps%20%C2%B7%20Open-source%20tools&descSize=18&descAlignY=72" alt="flexEST: Android apps and open-source tools" />
 </p>
 
-<h1 align="center">Hi, I'm Flex</h1>
+<h1 align="center">Hi, I'm Turgut</h1>
 
 <p align="center">
   <a href="https://telebeplus.com"><strong>Tələbə+</strong></a> ·
