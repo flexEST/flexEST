@@ -1,86 +1,53 @@
-<!-- Put this file in a repo named exactly "flexEST" (same as your username) → it shows on your profile -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:a371f7&height=200&section=header&text=flexEST&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=Your%20Title%20Here%20%C2%B7%20Your%20Focus%20Areas&descSize=18&descAlignY=72" alt="flexEST header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:a371f7&height=200&section=header&text=flexEST&fontSize=60&fontColor=ffffff&desc=Android%20apps%20%C2%B7%20Open-source%20tools&descSize=18&descAlignY=72" alt="flexEST: Android apps and open-source tools" />
 </p>
 
-<p align="center">
-  <a href="https://YOUR-WEBSITE.com"><img src="https://img.shields.io/badge/Portfolio-YOUR--WEBSITE.com-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-YOUR__EMAIL%40gmail.com-a371f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/flexEST?tab=repositories"><img src="https://img.shields.io/badge/Repositories-explore-3fb950?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-</p>
+<h1 align="center">Hi, I'm Flex</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+flexEST+%F0%9F%91%8B;Building+things+that+work;Always+learning+something+new" alt="Typing animation" />
+  <a href="https://telebeplus.com"><strong>Tələbə+</strong></a> ·
+  <a href="https://github.com/flexEST?tab=repositories"><strong>Explore my repositories</strong></a>
 </p>
-
----
 
 ## About
 
-I'm a **[your role, e.g. software engineer / student / developer]** from **[your city, country]** with hands-on experience across **[skill 1, skill 2, skill 3, skill 4]**. I build and ship real projects, [compete in / take part in / contribute to ...], and love turning ideas into practical products.
-
-I like **[what you enjoy: complex problems, learning new tools fast, clean design, etc.]**.
+I’m an IT student in Azerbaijan and the builder of [Tələbə+](https://telebeplus.com), an Android app that helps students keep track of class schedules, grades, attendance, and quizzes. I also publish developer tools for jobs like testing database restores, comparing deployment configs, and tracing Linux system calls.
 
 ## What I work on
 
 | Area | Focus |
-| ---- | ----- |
-| **[Area 1, e.g. Web / Full-stack]** | [Next.js, Node.js, PostgreSQL, ...] |
-| **[Area 2, e.g. AI / Data]** | [Python, scikit-learn, computer vision, ...] |
-| **[Area 3, e.g. Security]** | [CTFs, secure backends, ...] |
-| **[Area 4, e.g. Systems / Low level]** | [C, Linux, Docker, ...] |
-
-## Achievements
-
-| Category | Highlights |
-| -------- | ---------- |
-| 🏆 **Hackathons** | [e.g. 1st place at ... · 2nd place at ...] |
-| 🛡️ **Cybersecurity** | [e.g. Top 5 in ... CTF] |
-| 💻 **Programming** | [e.g. ICPC participant · Olympiad placement] |
-| 🌍 **Experience** | [e.g. 5+ hackathons, bootcamps, events] |
-
-## Portfolio
-
-<!-- Add a screenshot at assets/portfolio.jpg in this repo, or delete the image line -->
-[![Preview of my portfolio](assets/portfolio.jpg)](https://YOUR-WEBSITE.com "Open my portfolio")
-
-[**Visit YOUR-WEBSITE.com →**](https://YOUR-WEBSITE.com)
+| --- | --- |
+| Android | Flutter and Dart apps, from student tools to offline stock counts |
+| Backends and data | PostgreSQL, Supabase, and Firebase for app data and notifications |
+| Developer tools | Go, Python, and TypeScript for testing and automation |
+| Systems | C, eBPF, and Linux tooling |
 
 ## Selected projects
 
 | Project | What it does | Stack |
-| ------- | ------------ | ----- |
-| [**Project One**](https://github.com/flexEST/PROJECT-ONE) | One or two sentences about the problem it solves and how. | Tech · Tech · Tech |
-| [**Project Two**](https://github.com/flexEST/PROJECT-TWO) | One or two sentences about the problem it solves and how. | Tech · Tech · Tech |
-| [**Project Three**](https://github.com/flexEST/PROJECT-THREE) | One or two sentences about the problem it solves and how. | Tech · Tech · Tech |
+| --- | --- | --- |
+| [**Tələbə+**](https://telebeplus.com) | Class schedules, grades, attendance, and quizzes in one Android app | Flutter · Dart · Supabase · Firebase |
+| [**Barcode Intake**](https://github.com/flexEST/barcode-android) | Offline Android inventory scanner with quantity tracking and CSV export | Kotlin · Android |
+| [**eBPF Syscall Tracer**](https://github.com/flexEST/ebpf-syscall-tracer) | Traces Linux system calls with eBPF | C · eBPF · libbpf |
+| [**WAL KV Engine**](https://github.com/flexEST/wal-kv-engine) | Key-value storage engine with a write-ahead log | Go |
+| [**Tiny JIT Calc**](https://github.com/flexEST/tiny-jit-calc) | Compiles arithmetic expressions to native instructions on x86-64 and ARM64 | C11 |
 
 ## Tech
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,py,ts,js,rust,bash&theme=dark" alt="Languages" /><br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,prisma,postgres&theme=dark" alt="Frameworks and data" /><br />
-  <img src="https://skillicons.dev/icons?i=linux,docker,git,vercel&theme=dark" alt="Tools" />
-</p>
+**Languages:** Dart, Kotlin, Go, Python, C, TypeScript, JavaScript  
+**Frameworks and data:** Flutter, Android, PostgreSQL, Supabase, Firebase  
+**Tools and platforms:** Linux, Git, GitHub Actions, Vercel
 
-<!-- Browse icon names at https://skillicons.dev and swap in your own stack -->
+## Top languages
 
-## Activity
+![Language distribution by code size across my recent public GitHub repositories](./languages.svg)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=flexEST&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="170" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=flexEST&theme=tokyonight&hide_border=true" alt="GitHub streak" height="170" />
-</p>
+Percentages reflect code size across 25 recent public, non-fork repositories, not time spent or proficiency.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=flexEST&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+## Let’s connect
 
-## Let's connect
-
-Open to interesting projects, hackathon teams and engineering roles.
-**[YOUR-WEBSITE.com](https://YOUR-WEBSITE.com)** · **[YOUR_EMAIL@gmail.com](mailto:YOUR_EMAIL@gmail.com)**
+[Find me on GitHub](https://github.com/flexEST) · [Visit Tələbə+](https://telebeplus.com)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,100:58a6ff&height=100&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,100:58a6ff&height=100&section=footer" alt="" />
 </p>
