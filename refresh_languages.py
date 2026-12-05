@@ -1,5 +1,6 @@
 """Render a GitHub profile language card using public repository statistics."""
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from html import escape
 import json
 import os
@@ -22,17 +23,24 @@ def get(path, token):
 
 
 def counts(owner, token):
-    total = Counter()
+    picked = []
     for page in range(1, 100):
-        repos = get(f"/users/{quote(owner, safe='')}/repos?type=owner&per_page=100&page={page}", token)
+        repos = get(f"/users/{quote(owner, safe='')}/repos?type=owner&sort=pushed&direction=desc&per_page=100&page={page}", token)
         for repo in repos:
             if repo["fork"] or repo["private"] or not repo["size"] or repo["name"].lower() == owner.lower():
                 continue
-            name = quote(repo["name"], safe="")
-            total.update(get(f"/repos/{quote(owner, safe='')}/{name}/languages", token))
-        if len(repos) < 100:
-            return total
-    raise ValueError("Too many repository pages; refusing to publish partial statistics")
+            picked.append(repo["name"])
+            if len(picked) == 25:
+                break
+        if len(picked) == 25 or len(repos) < 100:
+            break
+    def language_counts(name):
+        return get(f"/repos/{quote(owner, safe='')}/{quote(name, safe='')}/languages", token)
+    total = Counter()
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for result in pool.map(language_counts, picked):
+            total.update(result)
+    return total
 
 
 def render(total):

@@ -2,8 +2,8 @@
 
 I build Tələbə+ and open-source tools for developers.
 
-## Languages across my public repos
+## Languages across my recent public repos
 
 ![Language distribution across my public GitHub repositories](./languages.svg)
 
-Measured by the bytes GitHub attributes to each language in public, non-fork repositories. These percentages aren't a measure of skill or coding time.
+Measured by the bytes GitHub attributes to each language in my 25 most recently pushed public, non-fork repositories (excluding this profile repo). These percentages aren't a measure of skill or coding time.
