@@ -11,7 +11,7 @@
 
 ## About
 
-I’m an IT student in Azerbaijan and the builder of [Tələbə+](https://telebeplus.com), an Android app that helps students keep track of class schedules, grades, attendance, and quizzes. I also publish developer tools for jobs like testing database restores, comparing deployment configs, and tracing Linux system calls.
+I’m an IT student in Azerbaijan and the builder of [Tələbə+](https://telebeplus.com), an Android app that helps students keep track of class schedules, grades, attendance, and quizzes. At supported universities, its Electronic Journal syncs real grades and attendance records from the official student portals (kabinetlər). I also publish developer tools for jobs like testing database restores, comparing deployment configs, and tracing Linux system calls.
 
 ## What I work on
 
