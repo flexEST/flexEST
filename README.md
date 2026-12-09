@@ -40,9 +40,9 @@ I’m an IT student in Azerbaijan and the builder of [Tələbə+](https://telebe
 
 ## Top languages
 
-![Language distribution by code size across my recent public GitHub repositories](./languages.svg)
+![Primary languages by repository count across 217 public and private repositories](./languages.svg)
 
-Percentages reflect code size across 25 recent public, non-fork repositories, not time spent or proficiency.
+Snapshot as of December 9, 2026: 192 public and 25 private repositories. Each repository is counted once by its GitHub primary language, not by code size.
 
 ## Let’s connect
 
