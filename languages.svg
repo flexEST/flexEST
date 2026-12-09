@@ -1,33 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="202" viewBox="0 0 480 202" role="img" aria-labelledby="title">
-<title id="title">Top languages by code size in public repositories</title>
-<rect x="1" y="1" width="478" height="200" rx="11" fill="#0d1117" stroke="#30363d"/>
-<text x="20" y="31" fill="#f0f6fc" font-family="sans-serif" font-size="17" font-weight="600">Top languages</text>
-<rect x="20" y="45" width="440" height="8" rx="4" fill="#30363d"/>
-<rect x="20.000" y="45" width="276.921" height="8" fill="#58a6ff"/>
-<circle cx="24" cy="73" r="4" fill="#58a6ff"/>
-<text x="35" y="77" fill="#f0f6fc" font-family="sans-serif" font-size="13">Python 62.9%</text>
-<rect x="296.921" y="45" width="81.919" height="8" fill="#56d364"/>
-<circle cx="252" cy="73" r="4" fill="#56d364"/>
-<text x="263" y="77" fill="#f0f6fc" font-family="sans-serif" font-size="13">C 18.6%</text>
-<rect x="378.840" y="45" width="19.293" height="8" fill="#f2cc60"/>
-<circle cx="24" cy="98" r="4" fill="#f2cc60"/>
-<text x="35" y="102" fill="#f0f6fc" font-family="sans-serif" font-size="13">Java 4.4%</text>
-<rect x="398.133" y="45" width="16.927" height="8" fill="#f778ba"/>
-<circle cx="252" cy="98" r="4" fill="#f778ba"/>
-<text x="263" y="102" fill="#f0f6fc" font-family="sans-serif" font-size="13">JavaScript 3.8%</text>
-<rect x="415.060" y="45" width="13.860" height="8" fill="#b392f0"/>
-<circle cx="24" cy="123" r="4" fill="#b392f0"/>
-<text x="35" y="127" fill="#f0f6fc" font-family="sans-serif" font-size="13">C++ 3.1%</text>
-<rect x="428.920" y="45" width="13.115" height="8" fill="#ffa657"/>
-<circle cx="252" cy="123" r="4" fill="#ffa657"/>
-<text x="263" y="127" fill="#f0f6fc" font-family="sans-serif" font-size="13">TypeScript 3.0%</text>
-<rect x="442.035" y="45" width="11.346" height="8" fill="#79c0ff"/>
-<circle cx="24" cy="148" r="4" fill="#79c0ff"/>
-<text x="35" y="152" fill="#f0f6fc" font-family="sans-serif" font-size="13">Go 2.6%</text>
-<rect x="453.382" y="45" width="3.793" height="8" fill="#d2a8ff"/>
-<circle cx="252" cy="148" r="4" fill="#d2a8ff"/>
-<text x="263" y="152" fill="#f0f6fc" font-family="sans-serif" font-size="13">Shell 0.9%</text>
-<rect x="457.175" y="45" width="2.825" height="8" fill="#8b949e"/>
-<circle cx="24" cy="173" r="4" fill="#8b949e"/>
-<text x="35" y="177" fill="#f0f6fc" font-family="sans-serif" font-size="13">Other 0.6%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" role="img" aria-labelledby="title desc">
+<title id="title">Primary languages by repository count</title>
+<desc id="desc">December 9, 2026 snapshot of 217 repositories, including public and private repositories. Python: 56; JavaScript: 45; C++: 35; HTML: 31; Perl: 23; Java: 8; Dart: 5; TypeScript: 4; Go: 3; C: 2; No language detected: 5.</desc>
+<defs><clipPath id="bar"><rect x="20" y="73" width="440" height="9" rx="4.5"/></clipPath></defs>
+<rect x="1" y="1" width="478" height="258" rx="11" fill="#0d1117" stroke="#30363d"/>
+<g font-family="sans-serif">
+<text x="20" y="31" fill="#f0f6fc" font-size="17" font-weight="600">Primary languages by repository count</text>
+<text x="20" y="54" fill="#a8b3c1" font-size="12">217 repositories · 192 public + 25 private · Dec 9, 2026</text>
+<g clip-path="url(#bar)" shape-rendering="crispEdges">
+<rect x="20.0000" y="73" width="113.5484" height="9" fill="#58a6ff"/>
+<rect x="133.5484" y="73" width="91.2442" height="9" fill="#f2cc60"/>
+<rect x="224.7926" y="73" width="70.9677" height="9" fill="#f778ba"/>
+<rect x="295.7604" y="73" width="62.8571" height="9" fill="#ffa657"/>
+<rect x="358.6175" y="73" width="46.6359" height="9" fill="#d2a8ff"/>
+<rect x="405.2535" y="73" width="16.2212" height="9" fill="#ff9b76"/>
+<rect x="421.4747" y="73" width="10.1382" height="9" fill="#56d4dd"/>
+<rect x="431.6129" y="73" width="8.1106" height="9" fill="#adbac7"/>
+<rect x="439.7235" y="73" width="6.0829" height="9" fill="#79c0ff"/>
+<rect x="445.8065" y="73" width="4.0553" height="9" fill="#56d364"/>
+<rect x="449.8618" y="73" width="10.1382" height="9" fill="#8b949e"/>
+</g>
+<circle cx="24" cy="102" r="4" fill="#58a6ff"/><text x="34" y="106" fill="#f0f6fc" font-size="13">Python · 56</text>
+<circle cx="254" cy="102" r="4" fill="#f2cc60"/><text x="264" y="106" fill="#f0f6fc" font-size="13">JavaScript · 45</text>
+<circle cx="24" cy="125" r="4" fill="#f778ba"/><text x="34" y="129" fill="#f0f6fc" font-size="13">C++ · 35</text>
+<circle cx="254" cy="125" r="4" fill="#ffa657"/><text x="264" y="129" fill="#f0f6fc" font-size="13">HTML · 31</text>
+<circle cx="24" cy="148" r="4" fill="#d2a8ff"/><text x="34" y="152" fill="#f0f6fc" font-size="13">Perl · 23</text>
+<circle cx="254" cy="148" r="4" fill="#ff9b76"/><text x="264" y="152" fill="#f0f6fc" font-size="13">Java · 8</text>
+<circle cx="24" cy="171" r="4" fill="#56d4dd"/><text x="34" y="175" fill="#f0f6fc" font-size="13">Dart · 5</text>
+<circle cx="254" cy="171" r="4" fill="#adbac7"/><text x="264" y="175" fill="#f0f6fc" font-size="13">TypeScript · 4</text>
+<circle cx="24" cy="194" r="4" fill="#79c0ff"/><text x="34" y="198" fill="#f0f6fc" font-size="13">Go · 3</text>
+<circle cx="254" cy="194" r="4" fill="#56d364"/><text x="264" y="198" fill="#f0f6fc" font-size="13">C · 2</text>
+<circle cx="24" cy="217" r="4" fill="#8b949e"/><text x="34" y="221" fill="#f0f6fc" font-size="13">No language detected · 5</text>
+<text x="20" y="242" fill="#a8b3c1" font-size="11">One primary language per repository, not code size.</text>
+</g>
 </svg>
